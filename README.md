@@ -1,5 +1,12 @@
 # British Airways Data Science Job Simulation (Forage)
 
+## Files
+
+| Task | Summary | Code |
+|---|---|---|
+| Task 1 | [Task1.pdf](Task1.pdf) | [task1.ipynb](task1.ipynb) |
+| Task 2 | [Task2.pdf](Task2.pdf) | [task2.ipynb](task2.ipynb) |
+
 ## Task 1: Lounge Eligibility Model
 
 A lookup table that estimates how many passengers can use each lounge tier at Terminal 3.
@@ -42,5 +49,6 @@ A Random Forest model that predicts whether a customer will complete a booking.
 
 ## Tools
 Python, pandas, scikit-learn, matplotlib, Apple Numbers
+
 ## Certificate
-[View my certificate](british%20airways.pdf)
+[View my certificate](britishairwayscertificate.pdf)
