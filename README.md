@@ -43,4 +43,4 @@ A Random Forest model that predicts whether a customer will complete a booking.
 ## Tools
 Python, pandas, scikit-learn, matplotlib, Apple Numbers
 ## Certificate
-[View my certificate](British airways.pdf)
+[View my certificate](british airways.pdf)
